@@ -1,0 +1,12 @@
+*.tar
+*.pt
+*.pth
+*.npz
+*.npy
+*.h5
+*.log
+__pycache__/
+.env
+.git
+data/
+checkpoints/
